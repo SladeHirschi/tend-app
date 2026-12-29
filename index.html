@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tend</title>
+    <meta name="description" content="A calm daily home for your habits, goals, food and training." />
+    <meta name="theme-color" content="#f5f3ed" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Tend" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tend" />
+    <meta property="og:description" content="Become who you want to be, a little at a time." />
+    <meta property="og:url" content="https://sladehirschi.github.io/tend-app/" />
+    <meta property="og:image" content="https://sladehirschi.github.io/tend-app/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="noindex" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script>
+      // Set the theme before first paint so dark mode never flashes white.
+      try {
+        const t = JSON.parse(localStorage.getItem('tend.v1') || '{}')?.state?.prefs?.theme || 'system'
+        const dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-DSyKnDFz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DJM3P28r.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
